@@ -8,3 +8,5 @@ Just create a home directory for them and grant them permissions.
 `mkdir /home/$user `
 
 `chown $user:$user /home/$user`
+
+**一次创建多个文件，用{}** 😄  `mkdir {Documents,data,source}`
