@@ -1,0 +1,1 @@
+http://col.dog/2015/11/22/Markdown-Syntax/
